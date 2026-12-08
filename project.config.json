@@ -1,0 +1,10 @@
+{
+  "appid": "wx53046079a75bc8d4",
+  "projectname": "SeaStar WeChat Mini Game",
+  "compileType": "game",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  }
+}
